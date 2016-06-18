@@ -15,6 +15,10 @@ Please note that all request must be POST and with a valid JSON body in order to
 
 Where: 
 
+|  Field  |                     Value                     |
+|:-------:|:---------------------------------------------:|
+| success |                    Boolean                    |
+| message | String, give some insight about what was made |
 
 ## Logs
 ``URL: api/logs``
