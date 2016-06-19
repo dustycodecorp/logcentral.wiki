@@ -3,7 +3,7 @@ The API currently support the following methods. Please do have in mind that all
 
 Example endpoint URL: **``http://logcentral.dev/api/logs/store?api_key=qwertyASD``**
 
-Please note that all request must be POST and with a valid JSON body in order to be processed correctly, the response given by LogCentral will be a JSON response with a HTTP 200 code, that will look like this. 
+Please note that all request must be POST and with a valid JSON body in order to be processed correctly, the response given by LogCentral will be a JSON response with a HTTP 200 code, that will look like this.
 
  ```json
 {
@@ -13,7 +13,7 @@ Please note that all request must be POST and with a valid JSON body in order to
 }
 ```
 
-Where: 
+Where:
 
 |  Field  |                     Value                     |
 |:-------:|:---------------------------------------------:|
@@ -23,7 +23,7 @@ Where:
 ## Logs
 ``URL: api/logs``
 
-The following actions are valid for: 
+The following actions are valid for:
 
 **Store ``/store``**
 
@@ -45,7 +45,7 @@ Response:
 }
 ```
 
-If you choose to send a log with **``have_diff: true``** then you can add the diffs like this: 
+If you choose to send a log with **``have_diff: true``** then you can add the diffs like this:
 
 ```json
 {
@@ -64,7 +64,7 @@ If you choose to send a log with **``have_diff: true``** then you can add the di
 
 }
 ```
-Reponse: 
+Reponse:
 ```json
 {
 	"success": true,
@@ -116,14 +116,14 @@ Response:
 
 This will return the diffs for a given log_id, passed in the request's body.
 
-Requests: 
+Requests:
 ```json
 {
     "log_id": 100
 }
 ```
 
-Reponse:
+Response:
 ```json
 {
 	"response": true,
