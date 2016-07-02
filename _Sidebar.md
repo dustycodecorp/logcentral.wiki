@@ -1,1 +1,1 @@
-asdasdasdasd
+[Install Process](https://github.com/dustycodecorp/logcentral/wiki#install-process)
