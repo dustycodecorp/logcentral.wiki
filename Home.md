@@ -1,5 +1,8 @@
 # Welcome to the LogCentral wiki!
-This is a work in progress, will be filling this documentation as write the code to version 1.0 :)
+>This is a work in progress, will be filling this documentation as write the code to version 1.0 :)
+
+## What is LogCentral?
+**LogCentral** is an app to keep all your logs organized in one place. LogCentral was developed so you don't have to look at those ugly log files anymore, so with it's fresh UI you can see the bigger picture fast and find a particular transaction easily.
 
 ## Install process
 The installation process in very simple you just git clone this repo into your desire folder, then you should do these 4 steps:
@@ -19,9 +22,6 @@ If you like to use the Google nocaptcha functionality and another settings you n
 NOCAPTCHA_SECRET=secret
 NOCAPTCHA_SITEKEY=sitekey
 
-## What is LogCentral?
-**LogCentral** is an app to keep all your logs organized in one place. LogCentral was developed so you don't have to look at those ugly log files anymore, so with it's fresh UI you can see the bigger picture fast and find a particular transaction easily.
-
 ## Troubleshooting
 
 #### I can only see a white screen
@@ -29,5 +29,6 @@ NOCAPTCHA_SITEKEY=sitekey
 This is often related with folder permission to the storage folder, a quick solution is to change it's permissions to 777
 
 ## Screenshots
-<img src="Assets/icon.png" width="200">
-![](https://raw.githubusercontent.com/dustycodecorp/dustycode-page/gh-pages/screenshots/logcentral/dashboard.png)
+<a href="https://raw.githubusercontent.com/dustycodecorp/dustycode-page/gh-pages/screenshots/logcentral/dashboard.png">
+<img src="https://raw.githubusercontent.com/dustycodecorp/dustycode-page/gh-pages/screenshots/logcentral/dashboard.png" width="800">
+</a>
