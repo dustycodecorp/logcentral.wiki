@@ -1,5 +1,5 @@
 # Welcome to the LogCentral wiki!
->This is a work in progress, will be filling this documentation as write the code to version 1.0 :)
+>This is a work in progress, this document will be updated as we make our way to v1.0
 
 ## What is LogCentral?
 
