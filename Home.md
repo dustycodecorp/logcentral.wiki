@@ -7,7 +7,7 @@
 
 ## Install process
 
-The installation process in very simple you just git clone this repo into your desire folder, then you should do these 4 steps:
+The installation process in very simple you just git clone this repo into your desire folder, then you should do these 5 steps:
 
 - composer install
 - configure your .env variables
@@ -19,7 +19,11 @@ After this your application should be ready to use. This have been tested on a 5
 
 #### Configure .env variables
 
-If you like to use the Google nocaptcha functionality and another settings you need to configure the .env file you should copy de .env.example to a file named .env and start from there. For example for the google captcha you need to update this variables:
+If you like to use the Google nocaptcha functionality and another settings you need to configure the .env file you should copy de .env.example to a file named .env and start from there.
+
+**Please make sure you run ``php artisan key:generate`` to generate a new secret key to your application **
+
+To make the google captcha you need to update this variables:
 
 ``NOCAPTCHA_SECRET=secret``
 
