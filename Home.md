@@ -62,30 +62,30 @@ This is possible via [LogCentral API](https://github.com/dustycodecorp/logcentra
 This is often related with folder permission to the storage folder, a quick solution is to change it's permissions to 777
 
 ## Screenshots
-<a href="https://raw.githubusercontent.com/dustycodecorp/dustycode-page/gh-pages/screenshots/logcentral/dashboard.png">
-<img src="https://raw.githubusercontent.com/dustycodecorp/dustycode-page/gh-pages/screenshots/logcentral/dashboard.png" width="800">
+<a href="https://dustycode.com/img/screenshots/logcentral/dashboard.png">
+<img src="https://dustycode.com/img/screenshots/logcentral/dashboard.png" width="800">
 </a>
 
-<a href="https://raw.githubusercontent.com/dustycodecorp/dustycode-page/gh-pages/screenshots/logcentral/projects.png">
-<img src="https://raw.githubusercontent.com/dustycodecorp/dustycode-page/gh-pages/screenshots/logcentral/projects.png" width="800">
+<a href="https://dustycode.com/img/screenshots/logcentral/projects.png">
+<img src="https://dustycode.com/img/screenshots/logcentral/projects.png" width="800">
 </a>
 
-<a href="https://raw.githubusercontent.com/dustycodecorp/dustycode-page/gh-pages/screenshots/logcentral/projects-show.png">
-<img src="https://raw.githubusercontent.com/dustycodecorp/dustycode-page/gh-pages/screenshots/logcentral/projects-show.png" width="800">
+<a href="https://dustycode.com/img/screenshots/logcentral/projects-show.png">
+<img src="https://dustycode.com/img/screenshots/logcentral/projects-show.png" width="800">
 </a>
 
-<a href="https://raw.githubusercontent.com/dustycodecorp/dustycode-page/gh-pages/screenshots/logcentral/streams.png">
-<img src="https://raw.githubusercontent.com/dustycodecorp/dustycode-page/gh-pages/screenshots/logcentral/streams.png" width="800">
+<a href="https://dustycode.com/img/screenshots/logcentral/streams.png">
+<img src="https://dustycode.com/img/screenshots/logcentral/streams.png" width="800">
 </a>
 
-<a href="https://raw.githubusercontent.com/dustycodecorp/dustycode-page/gh-pages/screenshots/logcentral/streams-show.png">
-<img src="https://raw.githubusercontent.com/dustycodecorp/dustycode-page/gh-pages/screenshots/logcentral/streams-show.png" width="800">
+<a href="https://dustycode.com/img/screenshots/logcentral/streams-show.png">
+<img src="https://dustycode.com/img/screenshots/logcentral/streams-show.png" width="800">
 </a>
 
-<a href="https://raw.githubusercontent.com/dustycodecorp/dustycode-page/gh-pages/screenshots/logcentral/logs.png">
-<img src="https://raw.githubusercontent.com/dustycodecorp/dustycode-page/gh-pages/screenshots/logcentral/logs.png" width="800">
+<a href="https://dustycode.com/img/screenshots/logcentral/logs.png">
+<img src="https://dustycode.com/img/screenshots/logcentral/logs.png" width="800">
 </a>
 
-<a href="https://raw.githubusercontent.com/dustycodecorp/dustycode-page/gh-pages/screenshots/logcentral/logs-show.png">
-<img src="https://raw.githubusercontent.com/dustycodecorp/dustycode-page/gh-pages/screenshots/logcentral/logs-show.png" width="800">
+<a href="https://dustycode.com/img/screenshots/logcentral/logs-show.png">
+<img src="https://dustycode.com/img/screenshots/logcentral/logs-show.png" width="800">
 </a>
